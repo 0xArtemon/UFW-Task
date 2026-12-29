@@ -7,7 +7,7 @@ sudo ufw allow in on eth0 to any port 8099
 sudo ufw limit 6050:6055/tcp   
 
 if [[ -n "$1" ]]; then  
-    sudo ufw status > "$1"
+    sudo ufw status verbose > "$1"
 else
-    sudo ufw status 
+    sudo ufw status verbose
 fi
